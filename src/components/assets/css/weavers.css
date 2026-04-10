@@ -1,0 +1,128 @@
+.long-arrow {
+  display: inline-block;
+  position: relative;
+  width: 60px;
+  /* Adjust for line length */
+  height: 3px;
+  background: black;
+  /* Arrow color */
+  margin-left: 10px;
+}
+
+.long-arrow::after {
+  content: '';
+  position: absolute;
+  top: -3px;
+  right: 0;
+  width: 10px;
+  height: 10px;
+  border-top: 3px solid black;
+  border-right: 3px solid black;
+  transform: rotate(45deg);
+}
+
+.zoom-hover {
+  overflow: hidden;
+}
+
+.zoom-hover img {
+  transition: transform 0.4s ease;
+}
+
+.zoom-hover:hover img {
+  transform: scale(1.1);
+  /* Increase scale as desired */
+}
+
+/*university*/
+
+.img_box {
+  width: 100px;
+  height: 100px;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.2);
+  padding: 10px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.img_box img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.img_box:hover img {
+  transform: scale(1.1);
+}
+
+.swiper-pagination {
+  margin-top: 10px;
+  position: relative !important;
+}
+
+.floating-buttons {
+  position: fixed;
+  bottom: 75px;
+  right: 25px;
+  z-index: 999;
+}
+
+.floating-buttons a {
+  display: block;
+  margin: 10px 0;
+  background-color: #25D366;
+  /* WhatsApp green */
+  border-radius: 50%;
+  padding: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  color: white;
+  font-size: 24px;
+  text-align: center;
+  width: 60px;
+  height: 60px;
+  transition: all 0.3s;
+}
+
+.floating-buttons a.call-button {
+  background-color: #34b7f1;
+  /* Call button color */
+}
+
+.floating-buttons a:hover {
+  transform: scale(1.1);
+}
+
+.sticky-active {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+.icon-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 2px solid #ddd;
+  border-radius: 50%;
+  transition: all 0.3s ease-in-out;
+}
+
+.icon-box:hover {
+  background: #f8f9fa; /* light hover background */
+  border-color: #007bff; /* blue border on hover */
+  transform: scale(1.1); /* thoda zoom hover pe */
+  cursor: pointer;
+}
